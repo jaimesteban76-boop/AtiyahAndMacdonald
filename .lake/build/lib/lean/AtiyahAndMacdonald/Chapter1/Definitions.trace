@@ -22,11 +22,11 @@
     ["imports",
      [["AtiyahAndMacdonald.Ring.Base transitive imports (legacy)",
        "083fd48f85f890fd"],
-      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "3c3bc904852f5e47"],
+      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "4a78f3071074d0b8"],
       ["AtiyahAndMacdonald.Ring.Base_Quotient transitive imports (legacy)",
-       "2d932725f9269983"],
+       "7e151d94e46a280f"],
       ["AtiyahAndMacdonald.Ring.Base_Quotient:importAllArts",
-       "746d42c0f69e77ce"]]]]],
+       "dc282b3425b2bdfd"]]]]],
   ["libs",
    [["import dynlibs", "00000000000006bb"],
     ["package external libraries", "00000000000006bb"],
@@ -41,4 +41,4 @@
   ["Module.name: AtiyahAndMacdonald.Chapter1.Definitions", "f3fdecfb9194d2d9"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "a340f0e981e22e3f"}
+ "depHash": "ee807c271c53570c"}

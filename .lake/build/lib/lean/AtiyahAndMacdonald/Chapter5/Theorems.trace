@@ -1,7 +1,7 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["0faf3f60a5f56471.olean"],
+ {"o": ["3aa719f16f005088.olean"],
   "m": false,
   "i": "c0cbe4c6822ec027.ilean",
   "c": "41ba6f63ecd014c1.c"},
@@ -30,14 +30,14 @@
      [["@AtiyahAndMacdonald:extraDep", "00000000000006bb"]]],
     ["imports",
      [["AtiyahAndMacdonald.Chapter5.Definitions transitive imports (legacy)",
-       "015bb66fb2739042"],
+       "dc6eec1a58d208c3"],
       ["AtiyahAndMacdonald.Chapter5.Definitions:importAllArts",
        "a3a3d35a623674cb"],
       ["AtiyahAndMacdonald.Module.Base transitive imports (legacy)",
-       "7a0b8bd2b7c802b1"],
+       "713e0f416b040f59"],
       ["AtiyahAndMacdonald.Module.Base:importAllArts", "6a7ff81231b8633a"],
       ["AtiyahAndMacdonald.Chapter1.Theorems transitive imports (legacy)",
-       "6ef0371608b88d2c"],
+       "b4da76b5af361856"],
       ["AtiyahAndMacdonald.Chapter1.Theorems:importAllArts",
        "a9dc1014e0bca6d1"]]]]],
   ["libs",
@@ -54,4 +54,4 @@
   ["Module.name: AtiyahAndMacdonald.Chapter5.Theorems", "4c3507ca5174c6aa"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "37afad3e94fe79bb"}
+ "depHash": "fd04e3a6ca6dfa6a"}

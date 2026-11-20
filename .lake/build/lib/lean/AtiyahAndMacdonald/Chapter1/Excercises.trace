@@ -18,7 +18,7 @@
      [["@AtiyahAndMacdonald:extraDep", "00000000000006bb"]]],
     ["imports",
      [["AtiyahAndMacdonald.Chapter1.Theorems transitive imports (legacy)",
-       "6ef0371608b88d2c"],
+       "b4da76b5af361856"],
       ["AtiyahAndMacdonald.Chapter1.Theorems:importAllArts",
        "a9dc1014e0bca6d1"]]]]],
   ["libs",
@@ -35,4 +35,4 @@
   ["Module.name: AtiyahAndMacdonald.Chapter1.Excercises", "29ee5c10f078802e"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "144e48e36037f2f1"}
+ "depHash": "4a14206b743c482b"}

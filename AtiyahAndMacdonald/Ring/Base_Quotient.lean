@@ -102,8 +102,7 @@ def quotient_pi_hom (I : Set R) (hI : IsIdeal I) : RingHom R (QuotientRing I hI)
 
 /-- Prove the canonical morphism is surjective.
     This allows you to say: if y ∈ A/I, there exists x ∈ A such that f(x) = y. -/
-theorem quotient_pi_surjective (I : Set R) (hI : IsIdeal I) :
-    Function.Surjective (quotient_pi_hom I hI) := by
+theorem quotient_pi_surjective (I : Set R) (hI : IsIdeal I) : Function.Surjective (quotient_pi_hom I hI) := by
   intro y
   rcases Quotient.exists_rep y with ⟨x, hx⟩
   use x
@@ -168,7 +167,7 @@ lemma comap_is_prime_containing (I : Set R) (hI : IsIdeal I) (P : Set (QuotientR
   simp[quotient_comap,ideal_contraction]
   simp[← ideal_is_kernel I hI,kernel] at hx
   rw[hx]
-  exact (hP.2.1.1)
+  exact hP.2.1.1
 
 
 --Commutative Diagrams of morphisms--
@@ -182,10 +181,29 @@ def quotient_induced_hom {A B : Type} [CommutativeRing A] [CommutativeRing B] (f
   map_add := by sorry
   map_mul := by sorry
   map_one := by sorry
-
+/--changes routes in the diagram-/
+theorem induced_hom_commutes {A B: Type} [CommutativeRing A] [CommutativeRing B](f:RingHom A B)(b:Set B) (hb:IsIdeal b) (y:A): (quotient_pi_hom b hb) (f y) = (quotient_induced_hom f b hb) ((quotient_pi_hom (ideal_contraction f b) (ideal_contraction_is_ideal f b hb)) y) := by rfl
 /-- 2. Prove that the induced homomorphism is injective. Notice that the injectivity of the induced map relies purely on the definition of ideal contraction, not on the original morphism f being injective! -/
 theorem quotient_induced_hom_inj {A B : Type} [CommutativeRing A] [CommutativeRing B]  (f : RingHom A B) (b : Set B) (hb : IsIdeal b) :  Isinj_hom (quotient_induced_hom f b hb) := by
-  sorry
+  rw[inj_iff_kernel]
+  ext x
+  constructor
+  simp[kernel]
+  intro hx
+  have h : ∃ y:A, quotient_pi_hom (ideal_contraction f b) (ideal_contraction_is_ideal f b hb) y = x := by exact Quotient.exists_rep x
+  obtain ⟨y, hy⟩:=  h
+  rw[← hy,← induced_hom_commutes] at hx
+  change x=0
+  rw[← hy]
+  have : y∈ ideal_contraction f b := by
+    apply Set.mem_preimage.mp
+    simp_rw [← ideal_is_kernel b hb, kernel]
+    exact hx
+  rw[← ideal_is_kernel (ideal_contraction f b) (ideal_contraction_is_ideal f b hb), kernel] at this
+  exact this
+  intro hx
+  rw[hx]
+  apply zero_in_kernel
 
 /-- 3. Package the homomorphism and the injectivity proof into the Subring structure.(Using f.hom to extract the RingHom from the Subring). -/
 def Commutative_Diagrams {A B : Type} [CommutativeRing A] [CommutativeRing B]  (f : RingHom A B) (b : Set B) (hb : IsIdeal b) : Subring (QuotientRing (ideal_contraction f b) (ideal_contraction_is_ideal f b hb)) (QuotientRing b hb) where

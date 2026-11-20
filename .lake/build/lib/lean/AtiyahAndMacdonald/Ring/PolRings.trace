@@ -1,10 +1,10 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["ed6c33dc8cdf69f1.olean"],
+ {"o": ["f0a477510fcd7653.olean"],
   "m": false,
-  "i": "63c2584ac4b84056.ilean",
-  "c": "92ec53629565a080.c"},
+  "i": "2da74bd35005d5b5.ilean",
+  "c": "ca570a3d209df232.c"},
  "log":
  [{"message":
    ".> LEAN_PATH=C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean c:\\Users\\jaime\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Ring\\PolRings.lean -o C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Ring\\PolRings.olean -i C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Ring\\PolRings.ilean -c C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Ring\\PolRings.c --setup C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Ring\\PolRings.setup.json --json",
@@ -22,10 +22,10 @@
    "AtiyahAndMacdonald/Ring/PolRings.lean:60:9: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Ring/PolRings.lean:131:65: Variable name `hI` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hI\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+   "AtiyahAndMacdonald/Ring/PolRings.lean:147:65: Variable name `hI` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hI\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Ring/PolRings.lean:135:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Ring/PolRings.lean:151:8: declaration uses `sorry`",
    "level": "warning"}],
  "inputs":
  [["deps",
@@ -34,9 +34,9 @@
     ["imports",
      [["AtiyahAndMacdonald.Ring.Base transitive imports (legacy)",
        "083fd48f85f890fd"],
-      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "3c3bc904852f5e47"],
+      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "4a78f3071074d0b8"],
       ["AtiyahAndMacdonald.Ring.Ring_Hom transitive imports (legacy)",
-       "7a0b8bd2b7c802b1"],
+       "713e0f416b040f59"],
       ["AtiyahAndMacdonald.Ring.Ring_Hom:importAllArts", "82f8bc9f1431ac42"],
       ["AtiyahAndMacdonald.Nat.Nat_Stuff transitive imports (legacy)",
        "083fd48f85f890fd"],
@@ -50,10 +50,10 @@
   ["Lean 4.35.0, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
    "6e1b3f3248ad81dc"],
   ["C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Ring\\PolRings.lean",
-   "9a070796e60bc57c"],
+   "6be1230c941f730f"],
   ["options", "00000000000006bb"],
   ["isModule: false", "feefd2a0d3a1847e"],
   ["Module.name: AtiyahAndMacdonald.Ring.PolRings", "b2f6434759f3413b"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "2ebc6cae4836af08"}
+ "depHash": "d5b09f010aa3f5d0"}

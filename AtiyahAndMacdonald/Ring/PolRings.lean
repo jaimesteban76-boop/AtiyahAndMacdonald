@@ -120,7 +120,23 @@ noncomputable def leading_coeff (f : Polynomial R) : R :=
 /-- A polynomial is monic if its leading coefficient is 1. -/
 def IsMonic (f : Polynomial R) : Prop :=
   leading_coeff f = 1
+/--Degenerate case 1 = 0, EVERY polynomial is trivially monic because all elements evaluate to 1. -/
+lemma monic_of_one_eq_zero (h : (1 : R) = 0) (f : Polynomial R) : IsMonic f := by
+  unfold IsMonic
+  have h_zero := eq_zero_of_one_eq_zero h (leading_coeff f)
+  rw [h_zero, ← h]
 
+
+
+/--Polynomial Properties--/
+
+theorem eval_hom_commutative {A B: Type} [CommutativeRing A] [CommutativeRing B] (f:RingHom A B) (p: Polynomial A) (a:A): eval_hom f p (f a)= f (p a) := by
+  simp [eval_hom, eval, sum_range]
+  induction p.bound with
+  | zero =>
+  simp[sum_range,add_zero,f.map_mul,mul_comm,hom_npow]
+  | succ n ih =>
+  simp [sum_range, ih ,← hom_npow f a (n+1), ← (f.map_mul (p.coeff (n + 1)) (a ^ (n + 1))), f.map_add]
 
 /-- A predicate to check if all coefficients of a polynomial belong to a given ideal I. -/
 def coeffs_in_ideal {R : Type} [CommutativeRing R] (I : Set R) (f : Polynomial R) : Prop :=

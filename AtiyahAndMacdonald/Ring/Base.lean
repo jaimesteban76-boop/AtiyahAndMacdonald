@@ -114,6 +114,14 @@ theorem neg_neg_positive (a : R) : -(-a) = a := by
       _ = -a + a := (add_left_neg a).symm
       _ = a + -a := add_comm (-a) a
   exact add_right_cancel (-a) (-(-a)) a h
+
+lemma eq_zero_of_one_eq_zero (h : (1 : R) = 0) (x : R) : x = 0 := by
+  calc
+    x = x * 1 := by exact Eq.symm (CommutativeRing.mul_one x)
+    _ = x * 0 := by rw [h]
+    _ = 0 *x := by exact mul_comm x 0
+    _ = 0     := by apply zero_mul
+
 -- Defines scalar multiplication recursively
 def nsmul : Nat → R → R
   | 0, _ => (0 : R)
@@ -144,15 +152,14 @@ structure IsIdeal (I : Set R) : Prop where
 theorem elementwise_to_absorb (I : Set R) : (∀ a x : R, x ∈ I → a * x ∈ I) ↔    ∀ a : R, set_mul  {a} I ⊆ I := by
   constructor
   intro ha a y hy
-  have ⟨u, v, hu, hv, heq⟩ := hy
-  subst hu
+  obtain ⟨u, v, hu, hv, heq⟩ := hy
   rw[← heq]
   apply ha
   exact hv
   intro ha a y hy
   apply ha a
   apply h_in_set_mul
-  exact ⟨ Set.mem_of_subset_of_mem (fun ⦃a_1⦄ a ↦ a) rfl, hy ⟩
+  exact ⟨rfl, hy⟩
 
 
 theorem Ideal_is_Ring (I:Set R)(hI: IsIdeal I ): (1:R)∈ I↔ ∀r:R, r∈ I := by

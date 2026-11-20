@@ -84,7 +84,7 @@
      [["@AtiyahAndMacdonald:extraDep", "00000000000006bb"]]],
     ["imports",
      [["AtiyahAndMacdonald.Chapter1.Definitions transitive imports (legacy)",
-       "ba0b0e5318035874"],
+       "e27e034c4d7e8528"],
       ["AtiyahAndMacdonald.Chapter1.Definitions:importAllArts",
        "2335e947fb6b6ae4"]]]]],
   ["libs",
@@ -101,4 +101,4 @@
   ["Module.name: AtiyahAndMacdonald.Chapter1.Theorems", "2d919134ffe11f28"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "ef3a75555ec5abe7"}
+ "depHash": "2a4551dff8f6a8e7"}

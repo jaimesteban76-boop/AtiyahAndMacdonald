@@ -16,7 +16,7 @@
     ["imports",
      [["AtiyahAndMacdonald.Ring.Base transitive imports (legacy)",
        "083fd48f85f890fd"],
-      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "3c3bc904852f5e47"]]]]],
+      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "4a78f3071074d0b8"]]]]],
   ["libs",
    [["import dynlibs", "00000000000006bb"],
     ["package external libraries", "00000000000006bb"],
@@ -31,4 +31,4 @@
   ["Module.name: AtiyahAndMacdonald.Ring.Ring_Hom", "16c3e2e15f8fcac2"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "1dbeb28f5b165b53"}
+ "depHash": "7b3999a16f53393a"}

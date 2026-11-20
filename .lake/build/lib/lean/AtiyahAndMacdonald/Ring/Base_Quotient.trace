@@ -1,9 +1,9 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["cf22ffe70f349b7a.olean"],
+ {"o": ["ee593df9fe96e878.olean"],
   "m": false,
-  "i": "c002b41cb1a129bb.ilean",
+  "i": "4b2c7e48872a68da.ilean",
   "c": "6a344230389b134e.c"},
  "log":
  [{"message":
@@ -19,22 +19,19 @@
    "AtiyahAndMacdonald/Ring/Base_Quotient.lean:75:0: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:132:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:131:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:136:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:135:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:140:6: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:139:6: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:159:6: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:158:6: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:176:4: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:187:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Ring/Base_Quotient.lean:175:4: declaration uses `sorry`",
    "level": "warning"}],
  "inputs":
  [["deps",
@@ -43,9 +40,9 @@
     ["imports",
      [["AtiyahAndMacdonald.Ring.Base transitive imports (legacy)",
        "083fd48f85f890fd"],
-      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "3c3bc904852f5e47"],
+      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "4a78f3071074d0b8"],
       ["AtiyahAndMacdonald.Ring.Ring_Hom transitive imports (legacy)",
-       "7a0b8bd2b7c802b1"],
+       "713e0f416b040f59"],
       ["AtiyahAndMacdonald.Ring.Ring_Hom:importAllArts",
        "82f8bc9f1431ac42"]]]]],
   ["libs",
@@ -56,10 +53,10 @@
   ["Lean 4.35.0, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
    "6e1b3f3248ad81dc"],
   ["C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Ring\\Base_Quotient.lean",
-   "c8c83a9935dc3cd2"],
+   "b47b112eef532673"],
   ["options", "00000000000006bb"],
   ["isModule: false", "feefd2a0d3a1847e"],
   ["Module.name: AtiyahAndMacdonald.Ring.Base_Quotient", "53f9853ad7efb3fa"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "ba8d96937ca664cf"}
+ "depHash": "b70613b7c1f9ba9b"}
