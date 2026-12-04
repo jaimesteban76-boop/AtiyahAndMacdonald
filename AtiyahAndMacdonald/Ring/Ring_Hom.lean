@@ -184,6 +184,7 @@ lemma pideal_extension_surj_mem (f:RingHom A B) (p: Spectrum A) (hf:Issurj_hom f
   exact p.2.2.1
   exact hf
 
+
 theorem inj_iff_kernel {A B : Type} [CommutativeRing A] [CommutativeRing B] (f : RingHom A B) : Isinj_hom f ↔ kernel f = {0} := by
   constructor
   intro h_inj

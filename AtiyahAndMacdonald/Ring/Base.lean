@@ -290,7 +290,7 @@ theorem principal_ideal_ismultiples (x:R): ideal_generated_by {x}=multiples_of x
   use r, r2
   simp_all
   constructor
-  exact Set.mem_of_subset_of_mem (fun ⦃a⦄ a_1 => a_1) rfl
+  rfl
   rw[hx]
   apply hI.2
-  exact Set.mem_of_subset_of_mem (fun ⦃a⦄ a_1 => a_1) rfl
+  rfl

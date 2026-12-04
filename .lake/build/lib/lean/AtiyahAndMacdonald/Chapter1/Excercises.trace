@@ -1,9 +1,9 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["9385376fd5521b8b.olean"],
+ {"o": ["35dfb51e8cdb07a2.olean"],
   "m": false,
-  "i": "645f06ca006365bc.ilean",
+  "i": "b551679f8319e586.ilean",
   "c": "b378a358797f43ff.c"},
  "log":
  [{"message":
@@ -29,10 +29,10 @@
   ["Lean 4.35.0, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
    "6e1b3f3248ad81dc"],
   ["C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Chapter1\\Excercises.lean",
-   "e8b032071889371f"],
+   "02451d9556f5eeb1"],
   ["options", "00000000000006bb"],
   ["isModule: false", "feefd2a0d3a1847e"],
   ["Module.name: AtiyahAndMacdonald.Chapter1.Excercises", "29ee5c10f078802e"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "4a14206b743c482b"}
+ "depHash": "deac413e978a60c3"}

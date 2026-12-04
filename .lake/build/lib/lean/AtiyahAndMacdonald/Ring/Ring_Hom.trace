@@ -1,9 +1,9 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["6df132c8e5f98c27.olean"],
+ {"o": ["f38eeb77f92ca4af.olean"],
   "m": false,
-  "i": "14dd6c257d38120c.ilean",
+  "i": "3cb79e62c1e40de6.ilean",
   "c": "46d6fc8a0f682574.c"},
  "log":
  [{"message":
@@ -16,7 +16,7 @@
     ["imports",
      [["AtiyahAndMacdonald.Ring.Base transitive imports (legacy)",
        "083fd48f85f890fd"],
-      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "4a78f3071074d0b8"]]]]],
+      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "ed5ba5cd56b34af5"]]]]],
   ["libs",
    [["import dynlibs", "00000000000006bb"],
     ["package external libraries", "00000000000006bb"],
@@ -25,10 +25,10 @@
   ["Lean 4.35.0, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
    "6e1b3f3248ad81dc"],
   ["C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Ring\\Ring_Hom.lean",
-   "22990629d4f60a88"],
+   "66c91af50fc8aba2"],
   ["options", "00000000000006bb"],
   ["isModule: false", "feefd2a0d3a1847e"],
   ["Module.name: AtiyahAndMacdonald.Ring.Ring_Hom", "16c3e2e15f8fcac2"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "7b3999a16f53393a"}
+ "depHash": "3f9138d01ffb616f"}

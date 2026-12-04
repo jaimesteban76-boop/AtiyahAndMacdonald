@@ -32,7 +32,7 @@
      [["AtiyahAndMacdonald.Chapter5.Definitions transitive imports (legacy)",
        "dc6eec1a58d208c3"],
       ["AtiyahAndMacdonald.Chapter5.Definitions:importAllArts",
-       "a3a3d35a623674cb"],
+       "b38a5367368acc3d"],
       ["AtiyahAndMacdonald.Module.Base transitive imports (legacy)",
        "713e0f416b040f59"],
       ["AtiyahAndMacdonald.Module.Base:importAllArts", "6a7ff81231b8633a"],
@@ -54,4 +54,4 @@
   ["Module.name: AtiyahAndMacdonald.Chapter5.Theorems", "4c3507ca5174c6aa"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "fd04e3a6ca6dfa6a"}
+ "depHash": "580e0970ea0bf604"}

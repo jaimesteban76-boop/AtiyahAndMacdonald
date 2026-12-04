@@ -78,8 +78,57 @@ theorem prop_1_2_i_iff_ii (h_nonzero : (1 : R) ≠ (0 : R)) : IsField R ↔ ∀ 
 
 
 
-theorem prop_1_2_i_iff_iii (h_nonzero : (1 : R) ≠ (0 : R)) : IsField R ↔ ∀ {B : Type} [CommutativeRing B], (1 : B) ≠ (0 : B) → ∀ (f : RingHom R B), Function.Injective f := by
-  sorry
+theorem prop_1_2_i_iff_iii (h_nonzero : (1 : R) ≠ (0 : R)) : IsField R ↔ ∀ {B : Type} [CommutativeRing B], (1 : B) ≠ (0 : B) → ∀ (f : RingHom R B), Isinj_hom f := by
+  constructor
+  intro hR B hB h01 f
+  rw [inj_iff_kernel f ]
+  ext x
+  constructor
+  intro hx
+  simp[kernel] at hx
+  by_contra h
+  obtain ⟨u, hu ⟩ := hR.2 x h
+  have : f (x*u)=0 := by
+    calc
+    _ = (f x) * f u := by exact f.map_mul x u
+    _ = 0 * f u := by rw[← hx]
+    _= 0 := by exact zero_mul (f.toFun u)
+  rw[hu, f.map_one] at this
+  exact h01 this
+  intro hx
+  rw[hx]
+  apply zero_in_kernel
+  rw[IsField]
+  intro hB
+  simp_all
+  intro x hx
+  let Ix:= multiples_of x
+  let Rx:= QuotientRing Ix (multiples_of_is_ideal x)
+  let f:= quotient_pi_hom Ix (multiples_of_is_ideal x)
+  by_cases h : Isinj_hom f
+  rw[inj_iff_kernel f, ideal_is_kernel] at h
+  have : x ∈ Ix := by
+    use 1, x
+    simp
+    constructor
+    rfl
+    rw[mul_comm, CommutativeRing.mul_one]
+  rw[h] at this
+  exact False.elim (hx this)
+  have hB_contraposition: ∀ {B:Type} [CommutativeRing B], ∀ (g :RingHom R B), ¬ (Isinj_hom g) → (1:B) =0 := by
+    intro A hA g hg
+    by_contra h
+    apply hg
+    apply hB h
+  have : 1∈ Ix := by
+    rw[← ideal_is_kernel Ix (multiples_of_is_ideal x)]
+    change f 1 = 0
+    rw[f.map_one]
+    apply hB_contraposition f h
+  obtain ⟨u,⟨v,⟨_,⟨hv,huv⟩⟩⟩⟩:= this
+  use u
+  rw[← hv, mul_comm, huv]
+
 
 --Theorem 1.3 Every Ring has at least one maximal ideal--
 theorem Thm1_3 : ¬ (MaximalIdealsof R= ∅):= by
