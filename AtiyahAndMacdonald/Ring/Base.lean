@@ -10,6 +10,11 @@ def sInter {α} (F: Set (Set α)): (Set α):=
 {x:α | ∀ I: Set α, I∈ F→ x∈ I}
 def sUnion {α} (F: Set (Set α)): (Set α):=
 {x:α | ∃ I: Set α, I∈ F → x∈ I}
+
+lemma sInter_subset_sInter {α} (F_1 F_2 : Set ( Set α)) (hs: F_1 ⊆ F_2) : sInter F_2 ⊆ sInter F_1 := by
+  intro a ha I hI
+  apply ha
+  exact Set.mem_of_subset_of_mem hs hI
 --Logic Lemmas--
 /-- Helper theorem to prove 4 propositions are equivalent via a cycle of implications. -/
 theorem prove_cycle_4 {P1 P2 P3 P4 : Prop}
@@ -197,7 +202,13 @@ def Spectrum (R:Type)[CommutativeRing R]: Set (Set R):=
 def PrimeIdealsContaining (I : Set R) : Set (Spectrum R) :=
   { J : Spectrum R |  I ⊆ J }
 -- --
-
+lemma IdealsContaining_subset (A B : Set R) (hs: A ⊆ B): IdealsContaining B ⊆ IdealsContaining A := by
+  intro J hJ
+  constructor
+  exact hJ.1
+  intro a ha
+  apply hJ.2
+  apply hs ha
 
 -- A maximal ideal is a maximal element within the family of proper ideals.
 def IsMaximalIdeal (M : Set R) : Prop :=

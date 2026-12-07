@@ -217,15 +217,83 @@ theorem prop_1_16 (I J : Set R) (hI : IsIdeal I) (hJ : IsIdeal J)(h_rad_coprime 
 --Proposition 1.17--
 variable {A B:Type}[CommutativeRing A][CommutativeRing B]
 
-theorem prop_1_17_ia (a: Set A)(ha: IsIdeal a)(f: RingHom A B): (a⊆ ideal_contraction  f (ideal_extension  f a )) := by
-  sorry
+lemma order_extension_lemma (c: Set A) (d: Set A)(hcd: c ⊆ d )(f:RingHom A B ): ideal_extension f c ⊆ ideal_extension f d := by
+  simp[ideal_extension, ideal_generated_by]
+  apply sInter_subset_sInter
+  apply IdealsContaining_subset
+  intro b hb
+  obtain ⟨a,ha ⟩ := hb
+  use a
+  constructor
+  apply hcd ha.1
+  exact ha.2
+
+theorem prop_1_17_ia (a: Set A)(f: RingHom A B): (a⊆ ideal_contraction  f (ideal_extension  f a )) := by
+  simp[ideal_contraction, ideal_extension, ideal_generated_by,IdealsContaining]
+  intro x _ _ hI
+  apply hI.2
+  use x
 theorem prop_1_17_ib (b: Set B)(hb: IsIdeal b)(f: RingHom A B): ideal_extension  f (ideal_contraction  f b ) ⊆ b:= by
-  sorry
+  simp[ ideal_extension,ideal_generated_by,IdealsContaining, ideal_contraction ]
+  intro x hx
+  apply hx
+  constructor
+  exact hb
+  intro a ha
+  obtain ⟨u,⟨hu1, hu2 ⟩  ⟩ := ha
+  rw[← hu2]
+  exact hu1
+
 theorem prop_1_17_iib (b: Set B)(hb: IsIdeal b)(f: RingHom A B): (ideal_contraction f b = ideal_contraction f (ideal_extension f (ideal_contraction f b))):= by
-  sorry
-theorem prop_1_17_iia (a :Set A) (ha: IsIdeal a)(f: RingHom A B) : ideal_extension f (ideal_contraction f (ideal_extension f a))=ideal_extension f a:= by
-  sorry
+  apply subset_antisymm
+  apply prop_1_17_ia
+  simp [ideal_contraction, ideal_extension, ideal_generated_by, IdealsContaining]
+  intro a hfa
+  apply hfa
+  simp [hb]
+  intro m hm
+  obtain ⟨u,⟨_,_⟩  ⟩ := hm
+  (expose_names; exact Set.mem_of_eq_of_mem (id (Eq.symm right)) left)
+
+theorem prop_1_17_iia (a :Set A) (f: RingHom A B) : ideal_extension f (ideal_contraction f (ideal_extension f a))=ideal_extension f a:= by
+  apply subset_antisymm
+  apply prop_1_17_ib
+  rw[ideal_extension]
+  exact ideal_gen_by_is_ideal {y | ∃ x, x ∈ a ∧ f.toFun x = y}
+  apply order_extension_lemma
+  apply prop_1_17_ia
+
+
 theorem characterization_of_contracted_ideals (f:RingHom A B): ContractedIdeals f = {a:Set A | IsIdeal a ∧ ideal_contraction f (ideal_extension f a)=a}:= by
-  sorry
+  ext I
+  constructor
+  intro hI
+  obtain ⟨J, hJ ⟩ := hI
+  rw[← hJ.2]
+  constructor
+  apply ideal_contraction_is_ideal
+  exact hJ.1
+  rw[← prop_1_17_iib]
+  exact hJ.1
+  intro hI
+  use ideal_extension f I
+  constructor
+  rw[ideal_extension]
+  exact ideal_gen_by_is_ideal {y | ∃ x, x ∈ I ∧ f.toFun x = y}
+  exact hI.2
+
 theorem characterization_of_extended_ideals (f:RingHom A B): ExtendedIdeals f= {b: Set B|IsIdeal b∧ ideal_extension f (ideal_contraction f b)=b}:= by
-  sorry
+  ext I
+  constructor
+  intro hI
+  obtain ⟨J, hJ ⟩ := hI
+  rw[← hJ.2]
+  constructor
+  rw[ideal_extension]
+  exact ideal_gen_by_is_ideal {y | ∃ x, x ∈ J ∧ f.toFun x = y}
+  apply prop_1_17_iia
+  intro hI
+  use ideal_contraction f I
+  constructor
+  exact ideal_contraction_is_ideal f I hI.1
+  exact hI.2

@@ -40,9 +40,9 @@
     ["imports",
      [["AtiyahAndMacdonald.Ring.Base transitive imports (legacy)",
        "083fd48f85f890fd"],
-      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "ed5ba5cd56b34af5"],
+      ["AtiyahAndMacdonald.Ring.Base:importAllArts", "29552c45c4687dc2"],
       ["AtiyahAndMacdonald.Ring.Ring_Hom transitive imports (legacy)",
-       "c0b5a292f83379d0"],
+       "26c6a5512a427f67"],
       ["AtiyahAndMacdonald.Ring.Ring_Hom:importAllArts",
        "53034b4b3a259be3"]]]]],
   ["libs",
@@ -59,4 +59,4 @@
   ["Module.name: AtiyahAndMacdonald.Ring.Base_Quotient", "53f9853ad7efb3fa"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "e99ef09fad81845a"}
+ "depHash": "3fdacfebd3bd956f"}

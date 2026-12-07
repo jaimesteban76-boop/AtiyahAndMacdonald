@@ -1,9 +1,9 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["84463d182956dce9.olean"],
+ {"o": ["bb2f67fed1b904b8.olean"],
   "m": false,
-  "i": "e8673e09ae899357.ilean",
+  "i": "1292441cb9f2ae5a.ilean",
   "c": "a44b400ceea31e51.c"},
  "log":
  [{"message":
@@ -25,10 +25,10 @@
   ["Lean 4.35.0, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
    "6e1b3f3248ad81dc"],
   ["C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Ring\\Base.lean",
-   "443af60ecbd2fcb8"],
+   "bd7c1df0d7ed2f41"],
   ["options", "00000000000006bb"],
   ["isModule: false", "feefd2a0d3a1847e"],
   ["Module.name: AtiyahAndMacdonald.Ring.Base", "cb1d3f10f5bb8a28"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "82279f91d5711361"}
+ "depHash": "019298873865ab2d"}
