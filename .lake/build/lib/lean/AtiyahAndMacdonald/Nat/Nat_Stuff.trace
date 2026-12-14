@@ -1,32 +1,31 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["20467f6819e8c199.olean"],
+ {"o": ["d986a62019cd01af.olean"],
   "m": false,
-  "i": "d0cb3d2db88ac5ef.ilean",
+  "i": "c9ad6eb3a4df8d87.ilean",
   "c": "7eb03961a9a60fd5.c"},
  "log":
  [{"message":
-   ".> LEAN_PATH=C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean c:\\Users\\jaime\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.lean -o C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.olean -i C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.ilean -c C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.c --setup C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.setup.json --json",
+   ".> LEAN_PATH=C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean c:\\Users\\jaime\\.elan\\toolchains\\leanprover--lean4---v4.37.0-rc2\\bin\\lean.exe C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.lean -o C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.olean -i C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.ilean -c C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.c --setup C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.setup.json --json",
    "level": "trace"},
   {"message":
    "AtiyahAndMacdonald/Nat/Nat_Stuff.lean:9:8: declaration uses `sorry`",
    "level": "warning"}],
  "inputs":
  [["deps",
-   [["AtiyahAndMacdonald/AtiyahAndMacdonald:extraDep",
-     [["@AtiyahAndMacdonald:extraDep", "00000000000006bb"]]],
+   [["AtiyahAndMacdonald/AtiyahAndMacdonald:extraDep", "3bbcb9642bf89ff6"],
     ["imports",
      [["Mathlib.Data.Set.Basic transitive imports (legacy)",
-       "d675a74e9e2b4eba"],
-      ["Mathlib.Data.Set.Basic:importAllArts", "55605282a7bcbd0f"]]]]],
+       "7c657ed2f7dac6f4"],
+      ["Mathlib.Data.Set.Basic:importAllArts", "4ff2c9f1aa0f1f7a"]]]]],
   ["libs",
    [["import dynlibs", "00000000000006bb"],
     ["package external libraries", "00000000000006bb"],
     ["module dynlibs", "00000000000006bb"],
     ["module plugins", "00000000000006bb"]]],
-  ["Lean 4.35.0, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
-   "6e1b3f3248ad81dc"],
+  ["Lean 4.37.0, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+   "d7bf00178e169b7e"],
   ["C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Nat\\Nat_Stuff.lean",
    "3b4c834c31b9c416"],
   ["options", "00000000000006bb"],
@@ -34,4 +33,4 @@
   ["Module.name: AtiyahAndMacdonald.Nat.Nat_Stuff", "2ab54be235a24859"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "7e223ef5641019cb"}
+ "depHash": "72bf446a9cb80d64"}

@@ -1,6 +1,6 @@
 {"platform": "x86_64-w64-windows-gnu",
  "options": {},
  "name": "mathlib",
- "leanHash": "470d5ce1400764999581fd26d5d72b00d990b0f4",
+ "leanHash": "97c12b4b3a30da846df0acb6ea9bedffa21428ea",
  "idx": 1,
- "configHash": "54da71ddb58a3092"}
+ "configHash": "5d7c5d529b11a6c7"}

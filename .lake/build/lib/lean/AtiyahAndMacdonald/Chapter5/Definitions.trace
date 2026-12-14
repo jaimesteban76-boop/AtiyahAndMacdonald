@@ -1,13 +1,37 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["6118d4c2d0ce44b4.olean"],
+ {"o": ["4076f033a833070b.olean"],
   "m": false,
-  "i": "b6039759681b582b.ilean",
-  "c": "4b6f1ee405db4bbb.c"},
+  "i": "c9a6bb0fef2dbf69.ilean",
+  "c": "371dcb403edc1f3c.c"},
  "log":
  [{"message":
-   ".> LEAN_PATH=C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean c:\\Users\\jaime\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Chapter5\\Definitions.lean -o C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Chapter5\\Definitions.olean -i C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Chapter5\\Definitions.ilean -c C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Chapter5\\Definitions.c --setup C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Chapter5\\Definitions.setup.json --json",
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Nat\\Nat_Stuff.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Nat\\Nat_Stuff.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   ".> LEAN_PATH=C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean c:\\Users\\jaime\\.elan\\toolchains\\leanprover--lean4---v4.37.0-rc2\\bin\\lean.exe C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Chapter5\\Definitions.lean -o C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Chapter5\\Definitions.olean -i C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Chapter5\\Definitions.ilean -c C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Chapter5\\Definitions.c --setup C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Chapter5\\Definitions.setup.json --json",
    "level": "trace"},
   {"message":
    "AtiyahAndMacdonald/Chapter5/Definitions.lean:37:9: declaration uses `sorry`",
@@ -26,27 +50,26 @@
    "level": "warning"}],
  "inputs":
  [["deps",
-   [["AtiyahAndMacdonald/AtiyahAndMacdonald:extraDep",
-     [["@AtiyahAndMacdonald:extraDep", "00000000000006bb"]]],
+   [["AtiyahAndMacdonald/AtiyahAndMacdonald:extraDep", "3bbcb9642bf89ff6"],
     ["imports",
      [["AtiyahAndMacdonald.Ring.PolRings transitive imports (legacy)",
-       "bc10bc10dbe96b63"],
-      ["AtiyahAndMacdonald.Ring.PolRings:importAllArts", "fe7c50e0933419e7"],
+       "e58ecdf776393b22"],
+      ["AtiyahAndMacdonald.Ring.PolRings:importAllArts", "a83674c48f307d88"],
       ["AtiyahAndMacdonald.Module.Base transitive imports (legacy)",
-       "713e0f416b040f59"],
-      ["AtiyahAndMacdonald.Module.Base:importAllArts", "6a7ff81231b8633a"]]]]],
+       "ad90239397cb6499"],
+      ["AtiyahAndMacdonald.Module.Base:importAllArts", "15291a462a5de1d5"]]]]],
   ["libs",
    [["import dynlibs", "00000000000006bb"],
     ["package external libraries", "00000000000006bb"],
     ["module dynlibs", "00000000000006bb"],
     ["module plugins", "00000000000006bb"]]],
-  ["Lean 4.35.0, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
-   "6e1b3f3248ad81dc"],
+  ["Lean 4.37.0, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+   "d7bf00178e169b7e"],
   ["C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Chapter5\\Definitions.lean",
-   "bf9236b3c7704fe0"],
+   "8c546b38b497187f"],
   ["options", "00000000000006bb"],
   ["isModule: false", "feefd2a0d3a1847e"],
   ["Module.name: AtiyahAndMacdonald.Chapter5.Definitions", "e85cb29730232feb"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "05b3294ea8893040"}
+ "depHash": "bda68a0d72bc8eee"}

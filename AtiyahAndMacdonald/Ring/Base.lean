@@ -146,7 +146,7 @@ def IsNilpotent (a : R) : Prop :=
   ∃ n : Nat, a ^ n = (0 : R)
 
 def set_mul (A B : Set R) : Set R :=
-  fun x => ∃ a b : R, a ∈ A ∧ b ∈ B ∧ a * b = x
+  {x| ∃ a b : R, a ∈ A ∧ b ∈ B ∧ a * b = x }
 theorem h_in_set_mul (A B: Set R)(a b :R): (a∈ A ∧ b ∈ B)→ a * b ∈ set_mul A B := by
   intro ⟨ha, hb  ⟩
   exact ⟨a,b, ha, hb ,rfl ⟩
@@ -233,7 +233,7 @@ theorem Arb_int_ideal (F : Set (Set R)) (hF : F ⊆ IdealsOf R) : IsIdeal (sInte
     and_intros
     (expose_names; exact Set.mem_of_subset_of_mem (fun ⦃a_1⦄ a => a) left)
     (expose_names; exact Set.mem_of_subset_of_mem (fun ⦃a⦄ a_1 => a_1) (left_1 I hI))
-    (expose_names; exact ((fun a => right) ∘ F) I)
+    (expose_names; exact add_right_cancel a (c * d) b (congrFun (congrArg HAdd.hAdd right) a))
 
 def ideal_generated_by (E : Set R) : Set R :=
   sInter (IdealsContaining E)
@@ -241,7 +241,7 @@ def ideal_generated_by (E : Set R) : Set R :=
 theorem ideal_gen_by_is_ideal (E: Set R): IsIdeal (ideal_generated_by E) := by
   apply Arb_int_ideal
   intro x hx
-  exact Set.mem_of_mem_inter_left hx
+  exact hx.1
 
 def multiples_of (x:R): Set R :=
 set_mul {y| y:R} {x}

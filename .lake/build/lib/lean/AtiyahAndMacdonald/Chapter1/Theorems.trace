@@ -1,104 +1,136 @@
 {"synthetic": false,
  "schemaVersion": "2025-09-10",
  "outputs":
- {"o": ["df6a767a7b5032bf.olean"],
+ {"o": ["f7528543889b7a39.olean"],
   "m": false,
-  "i": "35e873b1ab5d873f.ilean",
+  "i": "c511c2eb07a31473.ilean",
   "c": "6b96a61d0721d5ac.c"},
  "log":
  [{"message":
-   ".> LEAN_PATH=C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean c:\\Users\\jaime\\.elan\\toolchains\\leanprover--lean4---v4.35.0-rc3\\bin\\lean.exe C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Chapter1\\Theorems.lean -o C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Chapter1\\Theorems.olean -i C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Chapter1\\Theorems.ilean -c C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Chapter1\\Theorems.c --setup C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Chapter1\\Theorems.setup.json --json",
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald\\Ring\\Base.lean: imports `Mathlib.Data.Set.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file",
+   "level": "warning"},
+  {"message":
+   ".> LEAN_PATH=C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean c:\\Users\\jaime\\.elan\\toolchains\\leanprover--lean4---v4.37.0-rc2\\bin\\lean.exe C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Chapter1\\Theorems.lean -o C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Chapter1\\Theorems.olean -i C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\lib\\lean\\AtiyahAndMacdonald\\Chapter1\\Theorems.ilean -c C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Chapter1\\Theorems.c --setup C:\\Users\\jaime\\AtiyahAndMacdonald\\.lake\\build\\ir\\AtiyahAndMacdonald\\Chapter1\\Theorems.setup.json --json",
    "level": "trace"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:81:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:134:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:85:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:138:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:89:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:142:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:93:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:147:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:98:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:152:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:103:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:155:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:106:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:157:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:108:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:161:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:112:8: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:115:8: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:122:8: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:125:8: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:130:8: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:136:8: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:139:8: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:160:8: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:165:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:164:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
    "AtiyahAndMacdonald/Chapter1/Theorems.lean:171:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:173:8: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:175:8: declaration uses `sorry`",
-   "level": "warning"},
-  {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:177:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:174:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
    "AtiyahAndMacdonald/Chapter1/Theorems.lean:179:8: declaration uses `sorry`",
    "level": "warning"},
   {"message":
-   "AtiyahAndMacdonald/Chapter1/Theorems.lean:181:8: declaration uses `sorry`",
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:185:8: declaration uses `sorry`",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:188:8: declaration uses `sorry`",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:209:8: declaration uses `sorry`",
+   "level": "warning"},
+  {"message":
+   "AtiyahAndMacdonald/Chapter1/Theorems.lean:214:8: declaration uses `sorry`",
    "level": "warning"}],
  "inputs":
  [["deps",
-   [["AtiyahAndMacdonald/AtiyahAndMacdonald:extraDep",
-     [["@AtiyahAndMacdonald:extraDep", "00000000000006bb"]]],
+   [["AtiyahAndMacdonald/AtiyahAndMacdonald:extraDep", "3bbcb9642bf89ff6"],
     ["imports",
      [["AtiyahAndMacdonald.Chapter1.Definitions transitive imports (legacy)",
-       "e27e034c4d7e8528"],
+       "aa7d02ccdab672ff"],
       ["AtiyahAndMacdonald.Chapter1.Definitions:importAllArts",
-       "2335e947fb6b6ae4"]]]]],
+       "27c9dd00abfc79c5"]]]]],
   ["libs",
    [["import dynlibs", "00000000000006bb"],
     ["package external libraries", "00000000000006bb"],
     ["module dynlibs", "00000000000006bb"],
     ["module plugins", "00000000000006bb"]]],
-  ["Lean 4.35.0, commit 470d5ce1400764999581fd26d5d72b00d990b0f4",
-   "6e1b3f3248ad81dc"],
+  ["Lean 4.37.0, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea",
+   "d7bf00178e169b7e"],
   ["C:\\Users\\jaime\\AtiyahAndMacdonald\\AtiyahAndMacdonald\\Chapter1\\Theorems.lean",
-   "0d7e5294c4edcd97"],
+   "df689231671d00bf"],
   ["options", "00000000000006bb"],
   ["isModule: false", "feefd2a0d3a1847e"],
   ["Module.name: AtiyahAndMacdonald.Chapter1.Theorems", "2d919134ffe11f28"],
   ["Package.id?: (some AtiyahAndMacdonald)", "632a59f36dcb6f30"],
   ["Module.leanArgs: #[]", "00000000000006bb"]],
- "depHash": "2a4551dff8f6a8e7"}
+ "depHash": "c76e5c7fcf26c54b"}

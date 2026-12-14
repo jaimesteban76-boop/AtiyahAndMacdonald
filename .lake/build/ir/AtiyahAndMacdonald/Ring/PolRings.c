@@ -53,10 +53,18 @@ LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_eval__hom___redArg___lam__0(lean_
 LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_eval__hom___redArg(lean_object*, lean_object*, lean_object*, lean_object*);
 LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_eval__hom(lean_object*, lean_object*, lean_object*, lean_object*, lean_object*, lean_object*, lean_object*);
 LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_eval__hom___boxed(lean_object*, lean_object*, lean_object*, lean_object*, lean_object*, lean_object*, lean_object*);
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_ValidBoundsSet___redArg();
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_ValidBoundsSet___redArg___boxed(lean_object*);
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_ValidBoundsSet(lean_object*, lean_object*, lean_object*);
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_ValidBoundsSet___boxed(lean_object*, lean_object*, lean_object*);
 LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___redArg(lean_object*, lean_object*, lean_object*);
 LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___redArg___boxed(lean_object*, lean_object*, lean_object*);
 LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter(lean_object*, lean_object*, lean_object*, lean_object*);
 LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___boxed(lean_object*, lean_object*, lean_object*, lean_object*);
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_polynomial__ideal___redArg();
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_polynomial__ideal___redArg___boxed(lean_object*);
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_polynomial__ideal(lean_object*, lean_object*, lean_object*, lean_object*);
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_polynomial__ideal___boxed(lean_object*, lean_object*, lean_object*, lean_object*);
 LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_add__poly___redArg___lam__0(lean_object* v_coeff_1_, lean_object* v_coeff_2_, lean_object* v_toAdd_3_, lean_object* v_n_4_){
 _start:
 {
@@ -662,72 +670,139 @@ lean_dec_ref(v_inst_231_);
 return v_res_236_;
 }
 }
-LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___redArg(lean_object* v_x_237_, lean_object* v_h__1_238_, lean_object* v_h__2_239_){
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_ValidBoundsSet___redArg(){
 _start:
 {
-lean_object* v_zero_240_; uint8_t v_isZero_241_; 
-v_zero_240_ = lean_unsigned_to_nat(0u);
-v_isZero_241_ = lean_nat_dec_eq(v_x_237_, v_zero_240_);
-if (v_isZero_241_ == 1)
+lean_object* v___x_238_; 
+v___x_238_ = lean_box(0);
+return v___x_238_;
+}
+}
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_ValidBoundsSet___redArg___boxed(lean_object* v___dummy_239_){
+_start:
 {
-lean_object* v___x_242_; lean_object* v___x_243_; 
-lean_dec(v_h__2_239_);
-v___x_242_ = lean_box(0);
-v___x_243_ = lean_apply_1(v_h__1_238_, v___x_242_);
-return v___x_243_;
+lean_object* v_res_240_; 
+v_res_240_ = lp_AtiyahAndMacdonald_ValidBoundsSet___redArg();
+return v_res_240_;
+}
+}
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_ValidBoundsSet(lean_object* v_R_241_, lean_object* v_inst_242_, lean_object* v_f_243_){
+_start:
+{
+lean_object* v___x_244_; 
+v___x_244_ = lean_box(0);
+return v___x_244_;
+}
+}
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_ValidBoundsSet___boxed(lean_object* v_R_245_, lean_object* v_inst_246_, lean_object* v_f_247_){
+_start:
+{
+lean_object* v_res_248_; 
+v_res_248_ = lp_AtiyahAndMacdonald_ValidBoundsSet(v_R_245_, v_inst_246_, v_f_247_);
+lean_dec_ref(v_f_247_);
+lean_dec_ref(v_inst_246_);
+return v_res_248_;
+}
+}
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___redArg(lean_object* v_x_249_, lean_object* v_h__1_250_, lean_object* v_h__2_251_){
+_start:
+{
+lean_object* v_zero_252_; uint8_t v_isZero_253_; 
+v_zero_252_ = lean_unsigned_to_nat(0u);
+v_isZero_253_ = lean_nat_dec_eq(v_x_249_, v_zero_252_);
+if (v_isZero_253_ == 1)
+{
+lean_object* v___x_254_; lean_object* v___x_255_; 
+lean_dec(v_h__2_251_);
+v___x_254_ = lean_box(0);
+v___x_255_ = lean_apply_1(v_h__1_250_, v___x_254_);
+return v___x_255_;
 }
 else
 {
-lean_object* v_one_244_; lean_object* v_n_245_; lean_object* v___x_246_; 
-lean_dec(v_h__1_238_);
-v_one_244_ = lean_unsigned_to_nat(1u);
-v_n_245_ = lean_nat_sub(v_x_237_, v_one_244_);
-v___x_246_ = lean_apply_1(v_h__2_239_, v_n_245_);
-return v___x_246_;
-}
-}
-}
-LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___redArg___boxed(lean_object* v_x_247_, lean_object* v_h__1_248_, lean_object* v_h__2_249_){
-_start:
-{
-lean_object* v_res_250_; 
-v_res_250_ = lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___redArg(v_x_247_, v_h__1_248_, v_h__2_249_);
-lean_dec(v_x_247_);
-return v_res_250_;
-}
-}
-LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter(lean_object* v_motive_251_, lean_object* v_x_252_, lean_object* v_h__1_253_, lean_object* v_h__2_254_){
-_start:
-{
-lean_object* v_zero_255_; uint8_t v_isZero_256_; 
-v_zero_255_ = lean_unsigned_to_nat(0u);
-v_isZero_256_ = lean_nat_dec_eq(v_x_252_, v_zero_255_);
-if (v_isZero_256_ == 1)
-{
-lean_object* v___x_257_; lean_object* v___x_258_; 
-lean_dec(v_h__2_254_);
-v___x_257_ = lean_box(0);
-v___x_258_ = lean_apply_1(v_h__1_253_, v___x_257_);
+lean_object* v_one_256_; lean_object* v_n_257_; lean_object* v___x_258_; 
+lean_dec(v_h__1_250_);
+v_one_256_ = lean_unsigned_to_nat(1u);
+v_n_257_ = lean_nat_sub(v_x_249_, v_one_256_);
+v___x_258_ = lean_apply_1(v_h__2_251_, v_n_257_);
 return v___x_258_;
 }
-else
-{
-lean_object* v_one_259_; lean_object* v_n_260_; lean_object* v___x_261_; 
-lean_dec(v_h__1_253_);
-v_one_259_ = lean_unsigned_to_nat(1u);
-v_n_260_ = lean_nat_sub(v_x_252_, v_one_259_);
-v___x_261_ = lean_apply_1(v_h__2_254_, v_n_260_);
-return v___x_261_;
 }
 }
-}
-LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___boxed(lean_object* v_motive_262_, lean_object* v_x_263_, lean_object* v_h__1_264_, lean_object* v_h__2_265_){
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___redArg___boxed(lean_object* v_x_259_, lean_object* v_h__1_260_, lean_object* v_h__2_261_){
 _start:
 {
-lean_object* v_res_266_; 
-v_res_266_ = lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter(v_motive_262_, v_x_263_, v_h__1_264_, v_h__2_265_);
-lean_dec(v_x_263_);
-return v_res_266_;
+lean_object* v_res_262_; 
+v_res_262_ = lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___redArg(v_x_259_, v_h__1_260_, v_h__2_261_);
+lean_dec(v_x_259_);
+return v_res_262_;
+}
+}
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter(lean_object* v_motive_263_, lean_object* v_x_264_, lean_object* v_h__1_265_, lean_object* v_h__2_266_){
+_start:
+{
+lean_object* v_zero_267_; uint8_t v_isZero_268_; 
+v_zero_267_ = lean_unsigned_to_nat(0u);
+v_isZero_268_ = lean_nat_dec_eq(v_x_264_, v_zero_267_);
+if (v_isZero_268_ == 1)
+{
+lean_object* v___x_269_; lean_object* v___x_270_; 
+lean_dec(v_h__2_266_);
+v___x_269_ = lean_box(0);
+v___x_270_ = lean_apply_1(v_h__1_265_, v___x_269_);
+return v___x_270_;
+}
+else
+{
+lean_object* v_one_271_; lean_object* v_n_272_; lean_object* v___x_273_; 
+lean_dec(v_h__1_265_);
+v_one_271_ = lean_unsigned_to_nat(1u);
+v_n_272_ = lean_nat_sub(v_x_264_, v_one_271_);
+v___x_273_ = lean_apply_1(v_h__2_266_, v_n_272_);
+return v___x_273_;
+}
+}
+}
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter___boxed(lean_object* v_motive_274_, lean_object* v_x_275_, lean_object* v_h__1_276_, lean_object* v_h__2_277_){
+_start:
+{
+lean_object* v_res_278_; 
+v_res_278_ = lp_AtiyahAndMacdonald___private_AtiyahAndMacdonald_Ring_PolRings_0__sum__range_match__1_splitter(v_motive_274_, v_x_275_, v_h__1_276_, v_h__2_277_);
+lean_dec(v_x_275_);
+return v_res_278_;
+}
+}
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_polynomial__ideal___redArg(){
+_start:
+{
+lean_object* v___x_280_; 
+v___x_280_ = lean_box(0);
+return v___x_280_;
+}
+}
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_polynomial__ideal___redArg___boxed(lean_object* v___dummy_281_){
+_start:
+{
+lean_object* v_res_282_; 
+v_res_282_ = lp_AtiyahAndMacdonald_polynomial__ideal___redArg();
+return v_res_282_;
+}
+}
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_polynomial__ideal(lean_object* v_R_283_, lean_object* v_inst_284_, lean_object* v_I_285_, lean_object* v_hI_286_){
+_start:
+{
+lean_object* v___x_287_; 
+v___x_287_ = lean_box(0);
+return v___x_287_;
+}
+}
+LEAN_EXPORT lean_object* lp_AtiyahAndMacdonald_polynomial__ideal___boxed(lean_object* v_R_288_, lean_object* v_inst_289_, lean_object* v_I_290_, lean_object* v_hI_291_){
+_start:
+{
+lean_object* v_res_292_; 
+v_res_292_ = lp_AtiyahAndMacdonald_polynomial__ideal(v_R_288_, v_inst_289_, v_I_290_, v_hI_291_);
+lean_dec_ref(v_inst_289_);
+return v_res_292_;
 }
 }
 lean_object* initialize_Init(uint8_t builtin);
